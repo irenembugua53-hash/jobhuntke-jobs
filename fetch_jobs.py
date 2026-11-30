@@ -33,11 +33,23 @@ def from_workable(slug):
         yield j.get("title", ""), j.get("application_url") or j.get("url") or j.get("shortlink"), posted, json.dumps(j)
 
 def from_teamtailor(slug):
-    root = ET.fromstring(get("https://%s.teamtailor.com/jobs.rss" % slug))
-    for it in root.iter("item"):
-        when = it.findtext("pubDate")
-        posted = day(parsedate_to_datetime(when)) if when else ""
-        yield it.findtext("title", ""), it.findtext("link"), posted, ET.tostring(it, encoding="unicode")
+    base = "https://%s.teamtailor.com" % slug
+    try:
+        root = ET.fromstring(get(base + "/jobs.rss"))
+        for it in root.iter("item"):
+            when = it.findtext("pubDate")
+            posted = day(parsedate_to_datetime(when)) if when else ""
+            yield it.findtext("title", ""), it.findtext("link"), posted, ET.tostring(it, encoding="unicode")
+        return
+    except Exception:
+        pass  # no RSS feed: read the careers page instead
+    page = get(base + "/jobs")
+    paths = sorted(set(re.findall(r'href="(?:https://%s\.teamtailor\.com)?(/jobs/\d+-[a-z0-9-]+)' % re.escape(slug), page)))
+    for path in paths:
+        html = get(base + path)
+        m = re.search(r'"datePosted"\s*:\s*"(\d{4}-\d{2}-\d{2})', html)
+        title = re.sub(r"^\d+-", "", path.split("/")[-1]).replace("-", " ").title()
+        yield title, base + path, m.group(1) if m else "", html
 
 def from_recruitee(slug):
     for o in json.loads(get("https://%s.recruitee.com/api/offers/" % slug)).get("offers", []):
@@ -112,9 +124,11 @@ def main():
         print("All sources failed: keeping the previous jobs.json")
         return
     jobs.sort(key=lambda j: j["posted"], reverse=True)
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "max_days": MAX_DAYS, "jobs": jobs}, f, indent=1)
     print("Wrote %d jobs" % len(jobs))
 
 if __name__ == "__main__":
     main()
+
