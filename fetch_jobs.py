@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """JobHuntKE job updater. Runs on GitHub every 3 hours and writes docs/jobs.json.
-Keeps only Kenya/Africa-eligible roles posted in the last 5 days, from employers' own career pages."""
+Keeps only Kenya/Africa-eligible roles posted (or first listed) in the last 14 days, from employers' own career pages."""
 import json, re, os, datetime as dt, urllib.request, urllib.error, xml.etree.ElementTree as ET
+from urllib.parse import urljoin
 from email.utils import parsedate_to_datetime
 
-MAX_DAYS = 5
+MAX_DAYS = 14
 # ADD MORE EMPLOYERS HERE: (platform, company id on that platform, display name)
 # Platforms: workable, teamtailor, recruitee, lever, greenhouse. The id is the part of the careers link, e.g.
 # apply.workable.com/pavago -> "pavago";  remoteworld.teamtailor.com -> "remoteworld"
@@ -13,6 +14,11 @@ SOURCES = [
     ("teamtailor", "remoteworld", "Remote World"),
     ("workable", "cloudfactory", "CloudFactory"),
     ("greenhouse", "samainc", "Sama"),
+    ("recruitee", "dvtcareers", "DVT"),
+    # Career pages with no public feed: ("html", careers page link, name, pattern for job links). First-listed date is used.
+    ("html", "https://influx.com/careers", "Influx", r"/careers/jobs/\d+-[a-z0-9-]+"),
+    ("html", "https://careers-page.com/tanacareers", "Tana", r"/tanacareers/job/[A-Za-z0-9]+"),
+    ("html", "https://www.careers-page.com/operationsarmy-careers", "Operations Army", r"/operationsarmy-careers/job/[A-Za-z0-9]+"),
     ("teamtailor", "careers.getray.ai", "RAY AI"),  # a full web address also works
     # ("recruitee", "dvtcareers", "DVT"),
     # ("lever", "company-id", "Company Name"),
@@ -57,6 +63,22 @@ def from_teamtailor(slug):
         m = re.search(r'"datePosted"\s*:\s*"(\d{4}-\d{2}-\d{2})', html)
         title = re.sub(r"^\d+-", "", path.split("/")[-1]).replace("-", " ").title()
         yield title, base + path, m.group(1) if m else "", html
+
+def page_title(html):
+    m = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.S) or re.search(r"<title>(.*?)</title>", html, re.S)
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else ""
+
+def from_html(url, pattern):
+    page = get(url)
+    links = []
+    for href in re.findall(r'href="([^"#?]*)"', page):
+        full = urljoin(url, href)
+        if re.search(pattern, full) and full not in links:
+            links.append(full)
+    for link in links[:40]:
+        html = get(link)
+        m = re.search(r'"datePosted"\s*:\s*"(\d{4}-\d{2}-\d{2})', html)
+        yield page_title(html), link, m.group(1) if m else "", html
 
 def from_recruitee(slug):
     for o in json.loads(get("https://%s.recruitee.com/api/offers/" % slug)).get("offers", []):
@@ -114,15 +136,26 @@ def alive(url):
 
 def main():
     today, jobs, seen, ok_sources = dt.datetime.now(dt.timezone.utc).date(), [], set(), 0
-    for platform, slug, name in SOURCES:
+    try:
+        with open(OUT, encoding="utf-8") as fh:
+            first_seen = json.load(fh).get("seen", {})  # remembers when we first saw roles that show no posting date
+    except Exception:
+        first_seen = {}
+    seen_now = {}
+    for src in SOURCES:
+        platform, slug, name = src[0], src[1], src[2]
         try:
-            items = list(READERS[platform](slug))
+            items = list(from_html(slug, src[3]) if platform == "html" else READERS[platform](slug))
             ok_sources += 1
         except Exception as e:
             print("SOURCE FAILED %s/%s: %s" % (platform, slug, e))
             continue
         kept = 0
         for title, url, posted, text in items:
+            undated = not posted
+            if undated and url:
+                posted = first_seen.get(url, today.isoformat())
+                seen_now[url] = posted
             try:
                 age = (today - dt.date.fromisoformat(posted)).days
             except Exception:
@@ -134,7 +167,7 @@ def main():
             seen.add(url); kept += 1
             jobs.append({"t": "%s (%s)" % (title.strip(), name), "cat": cat, "hrs": hours(text), "exp": experience(title, text),
                          "pay": "unknown", "rate": "Pay not listed - confirm when you apply",
-                         "note": "%s: listed on the employer's own careers page." % name, "url": url, "posted": posted})
+                         "note": "%s: listed on the employer's own careers page." % name, "url": url, "posted": posted, **({"seen": True} if undated else {})})
         print("%s: %d fresh roles kept" % (name, kept))
     if ok_sources == 0:
         print("All sources failed: keeping the previous jobs.json")
@@ -142,9 +175,8 @@ def main():
     jobs.sort(key=lambda j: j["posted"], reverse=True)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
-        json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "max_days": MAX_DAYS, "jobs": jobs}, f, indent=1)
+        json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "max_days": MAX_DAYS, "jobs": jobs, "seen": seen_now}, f, indent=1)
     print("Wrote %d jobs" % len(jobs))
 
 if __name__ == "__main__":
     main()
-
