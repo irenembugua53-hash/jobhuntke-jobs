@@ -6,15 +6,22 @@ from email.utils import parsedate_to_datetime
 
 MAX_DAYS = 5
 # ADD MORE EMPLOYERS HERE: (platform, company id on that platform, display name)
-# Platforms: workable, teamtailor, recruitee, lever. The id is the part of the careers link, e.g.
+# Platforms: workable, teamtailor, recruitee, lever, greenhouse. The id is the part of the careers link, e.g.
 # apply.workable.com/pavago -> "pavago";  remoteworld.teamtailor.com -> "remoteworld"
 SOURCES = [
     ("workable", "pavago", "Pavago"),
     ("teamtailor", "remoteworld", "Remote World"),
+    ("workable", "cloudfactory", "CloudFactory"),
+    ("greenhouse", "samainc", "Sama"),
+    ("teamtailor", "careers.getray.ai", "RAY AI"),  # a full web address also works
     # ("recruitee", "dvtcareers", "DVT"),
     # ("lever", "company-id", "Company Name"),
 ]
-KEYWORDS = ("kenya", "nairobi", "africa", "worldwide", "anywhere in the world")
+KEYWORDS = ("kenya", "nairobi", "mombasa", "africa", "worldwide", "anywhere in the world")
+
+def eligible(text):
+    t = text.lower().replace("south africa", "").replace("south african", "")  # South Africa-only roles are not Kenya-eligible
+    return any(k in t for k in KEYWORDS)
 DEAD = ("no longer accepting", "no longer available", "position has been filled", "job is closed", "this job has expired", "page not found")
 UA = {"User-Agent": "Mozilla/5.0 (JobHuntKE job updater)"}
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "jobs.json")
@@ -33,7 +40,7 @@ def from_workable(slug):
         yield j.get("title", ""), j.get("application_url") or j.get("url") or j.get("shortlink"), posted, json.dumps(j)
 
 def from_teamtailor(slug):
-    base = "https://%s.teamtailor.com" % slug
+    base = ("https://" + slug) if "." in slug else ("https://%s.teamtailor.com" % slug)
     try:
         root = ET.fromstring(get(base + "/jobs.rss"))
         for it in root.iter("item"):
@@ -44,7 +51,7 @@ def from_teamtailor(slug):
     except Exception:
         pass  # no RSS feed: read the careers page instead
     page = get(base + "/jobs")
-    paths = sorted(set(re.findall(r'href="(?:https://%s\.teamtailor\.com)?(/jobs/\d+-[a-z0-9-]+)' % re.escape(slug), page)))
+    paths = sorted(set(re.findall(r'href="(?:%s)?(/jobs/\d+-[a-z0-9-]+)' % re.escape(base), page)))
     for path in paths:
         html = get(base + path)
         m = re.search(r'"datePosted"\s*:\s*"(\d{4}-\d{2}-\d{2})', html)
@@ -60,14 +67,23 @@ def from_lever(slug):
         posted = day(dt.datetime.fromtimestamp(o["createdAt"] / 1000, dt.timezone.utc)) if o.get("createdAt") else ""
         yield o.get("text", ""), o.get("hostedUrl"), posted, json.dumps(o)
 
-READERS = {"workable": from_workable, "teamtailor": from_teamtailor, "recruitee": from_recruitee, "lever": from_lever}
+def from_greenhouse(slug):
+    data = json.loads(get("https://boards-api.greenhouse.io/v1/boards/%s/jobs?content=true" % slug))
+    for j in data.get("jobs", []):
+        yield j.get("title", ""), j.get("absolute_url"), str(j.get("first_published") or j.get("updated_at") or "")[:10], json.dumps(j)
+
+def remote_ok(text):
+    t = text.lower()
+    return "remote" in t or '"telecommuting": true' in t or "work from home" in t
+
+READERS = {"greenhouse": from_greenhouse, "workable": from_workable, "teamtailor": from_teamtailor, "recruitee": from_recruitee, "lever": from_lever}
 
 def category(title):
     t = title.lower()
-    if any(w in t for w in ("tech", "qa", "tester", "testing", "help desk", "it support", "software", "developer")): return "tech"
+    if any(w in t for w in ("tech", "qa", "tester", "testing", "help desk", "it support", "support engineer")): return "tech"
     if any(w in t for w in ("virtual", "assistant", "admin", "secretary")): return "va"
     if any(w in t for w in ("customer", "support", "service", "chat", "agent", "call")): return "cs"
-    if any(w in t for w in ("data", "entry", "operations", "coordinator", "clerk")): return "data"
+    if any(w in t for w in ("data", "entry", "operations", "coordinator", "clerk", "annotat", "transcri")): return "data"
     if any(w in t for w in ("content", "social", "writer", "copy", "marketing", "community")): return "content"
     return None  # not one of our five fields: skipped
 
@@ -113,7 +129,7 @@ def main():
                 continue
             cat = category(title)
             if not url or url in seen or cat is None or age < -1 or age > MAX_DAYS: continue
-            if not any(k in text.lower() for k in KEYWORDS): continue
+            if not remote_ok(text) or not eligible(text) or any(w in title.lower() for w in ("developer", "programmer", "devops")): continue
             if not alive(url): continue
             seen.add(url); kept += 1
             jobs.append({"t": "%s (%s)" % (title.strip(), name), "cat": cat, "hrs": hours(text), "exp": experience(title, text),
