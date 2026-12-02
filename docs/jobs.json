@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-01T13:01:42+00:00",
+ "updated": "2026-12-02T06:15:15+00:00",
  "max_days": 14,
  "jobs": [
+  {
+   "t": "Copywriter (Pavago)",
+   "cat": "content",
+   "hrs": "ft",
+   "exp": "mid",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/ACD331E392/apply",
+   "posted": "2026-12-01"
+  },
+  {
+   "t": "Outbound Marketing Specialist (Pavago)",
+   "cat": "sales",
+   "hrs": "ft",
+   "exp": "mid",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/CF07E00C61/apply",
+   "posted": "2026-12-01"
+  },
   {
    "t": "Customer Success Engineer (Network Security) (Tana)",
    "cat": "cs",
@@ -39,6 +61,17 @@
    "seen": true
   },
   {
+   "t": "Inside Sales Representative (Pavago)",
+   "cat": "sales",
+   "hrs": "ft",
+   "exp": "mid",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/1EA9113A4A/apply",
+   "posted": "2026-11-30"
+  },
+  {
    "t": "Operations Specialist (Pavago)",
    "cat": "data",
    "hrs": "ft",
@@ -51,13 +84,24 @@
   },
   {
    "t": "Appointment Setter - (Legal Services) (Pavago)",
-   "cat": "cs",
+   "cat": "sales",
    "hrs": "ft",
    "exp": "senior",
    "pay": "unknown",
    "rate": "Pay not listed - confirm when you apply",
    "note": "Pavago: listed on the employer's own careers page.",
    "url": "https://apply.workable.com/j/4F93B8C15F/apply",
+   "posted": "2026-11-26"
+  },
+  {
+   "t": "Business Development Representative (Pavago)",
+   "cat": "sales",
+   "hrs": "ft",
+   "exp": "mid",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/1186537538/apply",
    "posted": "2026-11-26"
   },
   {
@@ -83,6 +127,39 @@
    "posted": "2026-11-26"
   },
   {
+   "t": "Sales Account Executive (Pavago)",
+   "cat": "sales",
+   "hrs": "ft",
+   "exp": "mid",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/3E7A260B61/apply",
+   "posted": "2026-11-26"
+  },
+  {
+   "t": "Sales Development Representative (Pavago)",
+   "cat": "sales",
+   "hrs": "ft",
+   "exp": "any",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/4B7D6DFAFC/apply",
+   "posted": "2026-11-26"
+  },
+  {
+   "t": "Appointment Setter (Pavago)",
+   "cat": "sales",
+   "hrs": "ft",
+   "exp": "senior",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/970EF503D7/apply",
+   "posted": "2026-11-24"
+  },
+  {
    "t": "Executive Assistant (Pavago)",
    "cat": "va",
    "hrs": "ft",
@@ -103,6 +180,17 @@
    "note": "DVT: listed on the employer's own careers page.",
    "url": "https://dvtcareers.recruitee.com/o/data-analytics-engineer-cape-town",
    "posted": "2026-11-24"
+  },
+  {
+   "t": "Sales Development Representative (Pavago)",
+   "cat": "sales",
+   "hrs": "ft",
+   "exp": "senior",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/952A1E6EE5/apply",
+   "posted": "2026-11-20"
   },
   {
    "t": "Customer Service Representative - Plumbing Services, Inbound Calls & App (Pavago)",
@@ -194,7 +282,7 @@
   },
   {
    "t": "Sales Assistant (Pavago)",
-   "cat": "va",
+   "cat": "sales",
    "hrs": "ft",
    "exp": "senior",
    "pay": "unknown",
