@@ -103,6 +103,7 @@ READERS = {"greenhouse": from_greenhouse, "workable": from_workable, "teamtailor
 def category(title):
     t = title.lower()
     if any(w in t for w in ("tech", "qa", "tester", "testing", "help desk", "it support", "support engineer")): return "tech"
+    if any(w in t for w in ("sales", "sdr", "bdr", "appointment", "lead gen", "business development", "outbound", "closer", "telemarket", "cold call")): return "sales"
     if any(w in t for w in ("virtual", "assistant", "admin", "secretary")): return "va"
     if any(w in t for w in ("customer", "support", "service", "chat", "agent", "call")): return "cs"
     if any(w in t for w in ("data", "entry", "operations", "coordinator", "clerk", "annotat", "transcri")): return "data"
@@ -180,3 +181,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
