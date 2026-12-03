@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-02T10:29:44+00:00",
+ "updated": "2026-12-03T14:49:27+00:00",
  "max_days": 14,
  "jobs": [
+  {
+   "t": "Senior Data Engineer \u2013 Cloud Data Platform - VT (DVT)",
+   "cat": "data",
+   "hrs": "other",
+   "exp": "senior",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "DVT: listed on the employer's own careers page.",
+   "url": "https://dvtcareers.recruitee.com/o/senior-data-engineer-cloud-data-platform-vt",
+   "posted": "2026-12-02"
+  },
   {
    "t": "Copywriter (Pavago)",
    "cat": "content",
@@ -235,61 +246,6 @@
    "note": "Pavago: listed on the employer's own careers page.",
    "url": "https://apply.workable.com/j/012EA7C11B/apply",
    "posted": "2026-11-19"
-  },
-  {
-   "t": "Community Manager (Pavago)",
-   "cat": "content",
-   "hrs": "ft",
-   "exp": "senior",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/D7283B722B/apply",
-   "posted": "2026-11-18"
-  },
-  {
-   "t": "Customer Success & Client Retention Expert (Pavago)",
-   "cat": "cs",
-   "hrs": "pt",
-   "exp": "any",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/65CEE6F3BB/apply",
-   "posted": "2026-11-18"
-  },
-  {
-   "t": "Data Entry Specialist (Pavago)",
-   "cat": "data",
-   "hrs": "ft",
-   "exp": "entry",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/FEA9674293/apply",
-   "posted": "2026-11-18"
-  },
-  {
-   "t": "Executive Assistant / Operations Assistant (Pavago)",
-   "cat": "va",
-   "hrs": "ft",
-   "exp": "mid",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/AF5FFC5F02/apply",
-   "posted": "2026-11-18"
-  },
-  {
-   "t": "Sales Assistant (Pavago)",
-   "cat": "sales",
-   "hrs": "ft",
-   "exp": "senior",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/FCD0491B53/apply",
-   "posted": "2026-11-18"
   }
  ],
  "seen": {
