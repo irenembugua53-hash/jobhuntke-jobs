@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:49:33+00:00",
+ "updated": "2026-12-05T00:46:56+00:00",
  "max_days": 14,
  "jobs": [
   {
@@ -284,23 +284,12 @@
    "t": "Data Analytics Engineer - Cape Town (DVT)",
    "cat": "data",
    "hrs": "other",
-   "exp": "senior",
+   "exp": "mid",
    "pay": "unknown",
    "rate": "Pay not listed - confirm when you apply",
    "note": "DVT: listed on the employer's own careers page.",
    "url": "https://dvtcareers.recruitee.com/o/data-analytics-engineer-cape-town",
    "posted": "2026-11-24"
-  },
-  {
-   "t": "Sales Development Representative (Pavago)",
-   "cat": "sales",
-   "hrs": "ft",
-   "exp": "senior",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/952A1E6EE5/apply",
-   "posted": "2026-11-20"
   }
  ],
  "seen": {
