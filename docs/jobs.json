@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:22:15+00:00",
+ "updated": "2026-12-07T12:55:48+00:00",
  "max_days": 14,
  "jobs": [
   {
@@ -135,30 +135,6 @@
    "posted": "2026-12-01"
   },
   {
-   "t": "Customer Success Engineer (Network Security) (Tana)",
-   "cat": "cs",
-   "hrs": "ft",
-   "exp": "entry",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Tana: listed on the employer's own careers page.",
-   "url": "https://careers-page.com/tanacareers/job/V67YV668",
-   "posted": "2026-12-01",
-   "seen": true
-  },
-  {
-   "t": "Customer Success Engineering Team Lead (Network Security) (Tana)",
-   "cat": "cs",
-   "hrs": "ft",
-   "exp": "senior",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Tana: listed on the employer's own careers page.",
-   "url": "https://careers-page.com/tanacareers/job/3W7645V8",
-   "posted": "2026-12-01",
-   "seen": true
-  },
-  {
    "t": "Tana Fellowship Program (Technical Roles) (Tana)",
    "cat": "tech",
    "hrs": "ft",
@@ -284,7 +260,7 @@
    "t": "Data Analytics Engineer - Cape Town (DVT)",
    "cat": "data",
    "hrs": "other",
-   "exp": "mid",
+   "exp": "senior",
    "pay": "unknown",
    "rate": "Pay not listed - confirm when you apply",
    "note": "DVT: listed on the employer's own careers page.",
@@ -293,9 +269,6 @@
   }
  ],
  "seen": {
-  "https://careers-page.com/tanacareers/job/W395X7WW": "2026-12-01",
-  "https://careers-page.com/tanacareers/job/V67YV668": "2026-12-01",
-  "https://careers-page.com/tanacareers/job/3W7645V8": "2026-12-01",
   "https://careers-page.com/tanacareers/job/5WY3R6Y3": "2026-12-01",
   "https://careers-page.com/tanacareers/job/QWW9439W": "2026-12-01",
   "https://www.careers-page.com/operationsarmy-careers/job/5WVV75V3": "2026-12-01",
