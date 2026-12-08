@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-07T12:55:48+00:00",
+ "updated": "2026-12-08T04:08:03+00:00",
  "max_days": 14,
  "jobs": [
+  {
+   "t": "Customer Success Engineer (Network Security) (Tana)",
+   "cat": "cs",
+   "hrs": "ft",
+   "exp": "entry",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Tana: listed on the employer's own careers page.",
+   "url": "https://careers-page.com/tanacareers/job/V67YV668",
+   "posted": "2026-12-08",
+   "seen": true
+  },
+  {
+   "t": "Customer Success Engineering Team Lead (Network Security) (Tana)",
+   "cat": "cs",
+   "hrs": "ft",
+   "exp": "senior",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Tana: listed on the employer's own careers page.",
+   "url": "https://careers-page.com/tanacareers/job/3W7645V8",
+   "posted": "2026-12-08",
+   "seen": true
+  },
   {
    "t": "AI-Native Marketing Coordinator (Pavago)",
    "cat": "data",
@@ -269,6 +293,8 @@
   }
  ],
  "seen": {
+  "https://careers-page.com/tanacareers/job/V67YV668": "2026-12-08",
+  "https://careers-page.com/tanacareers/job/3W7645V8": "2026-12-08",
   "https://careers-page.com/tanacareers/job/5WY3R6Y3": "2026-12-01",
   "https://careers-page.com/tanacareers/job/QWW9439W": "2026-12-01",
   "https://www.careers-page.com/operationsarmy-careers/job/5WVV75V3": "2026-12-01",
