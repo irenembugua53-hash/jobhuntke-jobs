@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-08T04:08:03+00:00",
+ "updated": "2026-12-08T17:55:45+00:00",
  "max_days": 14,
  "jobs": [
+  {
+   "t": "Appointment Setter (Pavago)",
+   "cat": "sales",
+   "hrs": "ft",
+   "exp": "mid",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/ABAA0ADDFE/apply",
+   "posted": "2026-12-08"
+  },
+  {
+   "t": "Customer Service & Dispatch Coordinator - (HVAC & Trades) (Pavago)",
+   "cat": "cs",
+   "hrs": "ft",
+   "exp": "mid",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/FD0D70E2BD/apply",
+   "posted": "2026-12-08"
+  },
   {
    "t": "Customer Success Engineer (Network Security) (Tana)",
    "cat": "cs",
