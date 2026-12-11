@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-10T09:17:16+00:00",
+ "updated": "2026-12-11T05:36:19+00:00",
  "max_days": 14,
  "jobs": [
+  {
+   "t": "Customer Service Representative (Pavago)",
+   "cat": "cs",
+   "hrs": "ft",
+   "exp": "senior",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/F60E5C4A5B/apply",
+   "posted": "2026-12-10"
+  },
+  {
+   "t": "Marketing Coordinator (Pavago)",
+   "cat": "data",
+   "hrs": "ft",
+   "exp": "mid",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/E723ED1359/apply",
+   "posted": "2026-12-10"
+  },
   {
    "t": "Community Manager (Pavago)",
    "cat": "content",
@@ -257,72 +279,6 @@
    "note": "Pavago: listed on the employer's own careers page.",
    "url": "https://apply.workable.com/j/0DAF878514/apply",
    "posted": "2026-11-30"
-  },
-  {
-   "t": "Appointment Setter - (Legal Services) (Pavago)",
-   "cat": "sales",
-   "hrs": "ft",
-   "exp": "senior",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/4F93B8C15F/apply",
-   "posted": "2026-11-26"
-  },
-  {
-   "t": "Business Development Representative (Pavago)",
-   "cat": "sales",
-   "hrs": "ft",
-   "exp": "mid",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/1186537538/apply",
-   "posted": "2026-11-26"
-  },
-  {
-   "t": "Customer Success Manager (Pavago)",
-   "cat": "cs",
-   "hrs": "ft",
-   "exp": "senior",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/CFCBA8DC0D/apply",
-   "posted": "2026-11-26"
-  },
-  {
-   "t": "Marketing Account Manager (Pavago)",
-   "cat": "content",
-   "hrs": "ft",
-   "exp": "senior",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/3E6D2CAEFE/apply",
-   "posted": "2026-11-26"
-  },
-  {
-   "t": "Sales Account Executive (Pavago)",
-   "cat": "sales",
-   "hrs": "ft",
-   "exp": "mid",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/3E7A260B61/apply",
-   "posted": "2026-11-26"
-  },
-  {
-   "t": "Sales Development Representative (Pavago)",
-   "cat": "sales",
-   "hrs": "ft",
-   "exp": "any",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/4B7D6DFAFC/apply",
-   "posted": "2026-11-26"
   }
  ],
  "seen": {
