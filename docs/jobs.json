@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-14T13:19:29+00:00",
+ "updated": "2026-12-15T11:55:25+00:00",
  "max_days": 14,
  "jobs": [
+  {
+   "t": "Senior Customer Service Lead & Trainer (Pavago)",
+   "cat": "cs",
+   "hrs": "ft",
+   "exp": "senior",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/AF8ED8E39B/apply",
+   "posted": "2026-12-14"
+  },
   {
    "t": "Executive Assistant (Pavago)",
    "cat": "va",
@@ -268,28 +279,6 @@
    "url": "https://careers-page.com/tanacareers/job/QWW9439W",
    "posted": "2026-12-01",
    "seen": true
-  },
-  {
-   "t": "Inside Sales Representative (Pavago)",
-   "cat": "sales",
-   "hrs": "ft",
-   "exp": "mid",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/1EA9113A4A/apply",
-   "posted": "2026-11-30"
-  },
-  {
-   "t": "Operations Specialist (Pavago)",
-   "cat": "data",
-   "hrs": "ft",
-   "exp": "any",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/0DAF878514/apply",
-   "posted": "2026-11-30"
   }
  ],
  "seen": {
