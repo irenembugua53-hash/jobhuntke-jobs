@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-15T11:55:25+00:00",
+ "updated": "2026-12-16T05:44:34+00:00",
  "max_days": 14,
  "jobs": [
+  {
+   "t": "Executive Assistant (Pavago)",
+   "cat": "va",
+   "hrs": "ft",
+   "exp": "mid",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/A4755B767A/apply",
+   "posted": "2026-12-15"
+  },
+  {
+   "t": "Executive Assistant (Operations & Client Coordination) (Pavago)",
+   "cat": "va",
+   "hrs": "ft",
+   "exp": "mid",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/CA230108D2/apply",
+   "posted": "2026-12-15"
+  },
+  {
+   "t": "Sales Development Representative (Pavago)",
+   "cat": "sales",
+   "hrs": "ft",
+   "exp": "senior",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/F636317FFD/apply",
+   "posted": "2026-12-15"
+  },
   {
    "t": "Senior Customer Service Lead & Trainer (Pavago)",
    "cat": "cs",
@@ -12,17 +45,6 @@
    "note": "Pavago: listed on the employer's own careers page.",
    "url": "https://apply.workable.com/j/AF8ED8E39B/apply",
    "posted": "2026-12-14"
-  },
-  {
-   "t": "Executive Assistant (Pavago)",
-   "cat": "va",
-   "hrs": "ft",
-   "exp": "mid",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/BEA5E2C209/apply",
-   "posted": "2026-12-12"
   },
   {
    "t": "Customer Service Representative (Pavago)",
@@ -245,40 +267,6 @@
    "note": "DVT: listed on the employer's own careers page.",
    "url": "https://dvtcareers.recruitee.com/o/senior-data-engineer-cloud-data-platform-vt",
    "posted": "2026-12-02"
-  },
-  {
-   "t": "Copywriter (Pavago)",
-   "cat": "content",
-   "hrs": "ft",
-   "exp": "mid",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/ACD331E392/apply",
-   "posted": "2026-12-01"
-  },
-  {
-   "t": "Outbound Marketing Specialist (Pavago)",
-   "cat": "sales",
-   "hrs": "ft",
-   "exp": "mid",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/CF07E00C61/apply",
-   "posted": "2026-12-01"
-  },
-  {
-   "t": "Tana Fellowship Program (Technical Roles) (Tana)",
-   "cat": "tech",
-   "hrs": "ft",
-   "exp": "any",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Tana: listed on the employer's own careers page.",
-   "url": "https://careers-page.com/tanacareers/job/QWW9439W",
-   "posted": "2026-12-01",
-   "seen": true
   }
  ],
  "seen": {
