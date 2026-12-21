@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-21T14:41:33+00:00",
+ "updated": "2026-12-21T22:26:44+00:00",
  "max_days": 14,
  "jobs": [
+  {
+   "t": "Appointment Setter - (Legal Services) (Pavago)",
+   "cat": "sales",
+   "hrs": "ft",
+   "exp": "senior",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/2760ABC256/apply",
+   "posted": "2026-12-21"
+  },
   {
    "t": "Inside Sales Representative (Pavago)",
    "cat": "sales",
@@ -188,35 +199,9 @@
    "note": "Pavago: listed on the employer's own careers page.",
    "url": "https://apply.workable.com/j/FD0D70E2BD/apply",
    "posted": "2026-12-08"
-  },
-  {
-   "t": "Tufin Customer Success Engineer TF45 (Tana)",
-   "cat": "cs",
-   "hrs": "ft",
-   "exp": "entry",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Tana: listed on the employer's own careers page.",
-   "url": "https://careers-page.com/tanacareers/job/V67YV668",
-   "posted": "2026-12-08",
-   "seen": true
-  },
-  {
-   "t": "Tufin Customer Success Engineering Team Lead TF45 (Tana)",
-   "cat": "cs",
-   "hrs": "ft",
-   "exp": "senior",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Tana: listed on the employer's own careers page.",
-   "url": "https://careers-page.com/tanacareers/job/3W7645V8",
-   "posted": "2026-12-08",
-   "seen": true
   }
  ],
  "seen": {
-  "https://careers-page.com/tanacareers/job/V67YV668": "2026-12-08",
-  "https://careers-page.com/tanacareers/job/3W7645V8": "2026-12-08",
   "https://careers-page.com/tanacareers/job/5WY3R6Y3": "2026-12-01",
   "https://careers-page.com/tanacareers/job/QWW9439W": "2026-12-01",
   "https://www.careers-page.com/operationsarmy-careers/job/5WVV75V3": "2026-12-01",
