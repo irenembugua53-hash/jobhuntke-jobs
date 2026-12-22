@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-22T16:33:31+00:00",
+ "updated": "2026-12-22T22:52:07+00:00",
  "max_days": 14,
  "jobs": [
+  {
+   "t": "Appointment Setter (Pavago)",
+   "cat": "sales",
+   "hrs": "ft",
+   "exp": "senior",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/23C0512548/apply",
+   "posted": "2026-12-22"
+  },
   {
    "t": "Technical Account Manager (DVT)",
    "cat": "tech",
