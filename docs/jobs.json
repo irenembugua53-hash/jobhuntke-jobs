@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-22T06:05:04+00:00",
+ "updated": "2026-12-22T16:33:31+00:00",
  "max_days": 14,
  "jobs": [
+  {
+   "t": "Technical Account Manager (DVT)",
+   "cat": "tech",
+   "hrs": "other",
+   "exp": "senior",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "DVT: listed on the employer's own careers page.",
+   "url": "https://dvtcareers.recruitee.com/o/technical-account-manager",
+   "posted": "2026-12-22"
+  },
   {
    "t": "Appointment Setter - (Legal Services) (Pavago)",
    "cat": "sales",
