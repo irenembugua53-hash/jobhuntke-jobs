@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:11:20+00:00",
+ "updated": "2026-12-29T06:35:00+00:00",
  "max_days": 14,
  "jobs": [
   {
@@ -11,6 +11,28 @@
    "rate": "Pay not listed - confirm when you apply",
    "note": "Pavago: listed on the employer's own careers page.",
    "url": "https://apply.workable.com/j/019950520D/apply",
+   "posted": "2026-12-28"
+  },
+  {
+   "t": "Sales Manager (Pavago)",
+   "cat": "sales",
+   "hrs": "ft",
+   "exp": "senior",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/B452BFDE23/apply",
+   "posted": "2026-12-28"
+  },
+  {
+   "t": "Senior Customer Service Lead & Trainer (Pavago)",
+   "cat": "cs",
+   "hrs": "ft",
+   "exp": "senior",
+   "pay": "unknown",
+   "rate": "Pay not listed - confirm when you apply",
+   "note": "Pavago: listed on the employer's own careers page.",
+   "url": "https://apply.workable.com/j/6567B96FFF/apply",
    "posted": "2026-12-28"
   },
   {
@@ -144,17 +166,6 @@
    "note": "Pavago: listed on the employer's own careers page.",
    "url": "https://apply.workable.com/j/F636317FFD/apply",
    "posted": "2026-12-15"
-  },
-  {
-   "t": "Senior Customer Service Lead & Trainer (Pavago)",
-   "cat": "cs",
-   "hrs": "ft",
-   "exp": "senior",
-   "pay": "unknown",
-   "rate": "Pay not listed - confirm when you apply",
-   "note": "Pavago: listed on the employer's own careers page.",
-   "url": "https://apply.workable.com/j/AF8ED8E39B/apply",
-   "posted": "2026-12-14"
   }
  ],
  "seen": {
